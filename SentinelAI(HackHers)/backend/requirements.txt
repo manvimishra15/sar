@@ -1,0 +1,43 @@
+# ─────────────────────────────────────────────
+# AML Fraud Detection System – Python Dependencies
+# Python 3.14 compatible (uses >= to get pre-built wheels)
+# ─────────────────────────────────────────────
+
+# ── Web Frameworks ──────────────────────────
+fastapi>=0.115.0
+uvicorn>=0.30.0
+flask>=3.0.0
+flask-cors>=4.0.0
+
+# ── Data Validation ─────────────────────────
+# pydantic 2.11+ ships pydantic-core wheels for Python 3.14
+pydantic>=2.11.0
+
+# ── Dashboard ───────────────────────────────
+streamlit>=1.40.0
+
+# ── Data Processing ─────────────────────────
+pandas>=2.2.0
+numpy>=1.26.0
+
+# ── Machine Learning ────────────────────────
+scikit-learn>=1.3.0
+xgboost>=2.0.0
+joblib>=1.3.0
+
+# ── Visualisation ───────────────────────────
+plotly>=5.17.0
+
+# ── Database ────────────────────────────────
+pymongo>=4.5.0
+
+# ── PDF Parsing & Generation ────────────────
+PyMuPDF>=1.23.0
+fpdf2>=2.7.0
+
+# ── LLM / NLP ───────────────────────────────
+transformers>=4.30.0
+torch>=2.0.0
+
+# ── HTTP Client ─────────────────────────────
+requests>=2.31.0

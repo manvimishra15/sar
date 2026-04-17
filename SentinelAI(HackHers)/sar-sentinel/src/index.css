@@ -1,0 +1,120 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 30 25% 96%;
+    --foreground: 213 80% 14%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 213 80% 14%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 213 80% 14%;
+
+    --primary: 213 80% 14%;
+    --primary-foreground: 30 25% 96%;
+
+    --secondary: 174 58% 40%;
+    --secondary-foreground: 0 0% 100%;
+
+    --accent: 213 95% 58%;
+    --accent-foreground: 0 0% 100%;
+
+    --premium: 39 35% 59%;
+    --premium-foreground: 213 80% 14%;
+
+    --muted: 30 15% 92%;
+    --muted-foreground: 213 20% 46%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --risk-high: 0 84% 60%;
+    --risk-medium: 38 92% 50%;
+    --risk-low: 142 71% 45%;
+
+    --border: 30 15% 88%;
+    --input: 30 15% 88%;
+    --ring: 213 95% 58%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 213 80% 14%;
+    --sidebar-foreground: 30 25% 90%;
+    --sidebar-primary: 39 35% 59%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 213 60% 20%;
+    --sidebar-accent-foreground: 30 25% 96%;
+    --sidebar-border: 213 60% 20%;
+    --sidebar-ring: 213 95% 58%;
+  }
+
+  .dark {
+    --background: 213 80% 8%;
+    --foreground: 30 25% 96%;
+
+    --card: 213 60% 12%;
+    --card-foreground: 30 25% 96%;
+
+    --popover: 213 60% 12%;
+    --popover-foreground: 30 25% 96%;
+
+    --primary: 30 25% 96%;
+    --primary-foreground: 213 80% 14%;
+
+    --secondary: 174 58% 40%;
+    --secondary-foreground: 0 0% 100%;
+
+    --accent: 213 95% 58%;
+    --accent-foreground: 0 0% 100%;
+
+    --premium: 39 35% 59%;
+    --premium-foreground: 0 0% 100%;
+
+    --muted: 213 40% 18%;
+    --muted-foreground: 30 15% 65%;
+
+    --destructive: 0 62% 30%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 213 40% 18%;
+    --input: 213 40% 18%;
+    --ring: 213 95% 58%;
+
+    --sidebar-background: 213 80% 8%;
+    --sidebar-foreground: 30 25% 90%;
+    --sidebar-primary: 39 35% 59%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 213 60% 14%;
+    --sidebar-accent-foreground: 30 25% 96%;
+    --sidebar-border: 213 60% 14%;
+    --sidebar-ring: 213 95% 58%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+  }
+}
+
+@layer utilities {
+  .font-heading {
+    font-family: 'Playfair Display', serif;
+  }
+  .font-body {
+    font-family: 'Inter', sans-serif;
+  }
+}

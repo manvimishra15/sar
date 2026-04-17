@@ -1,0 +1,2072 @@
+[
+  {
+    "time": "2026-03-28 02:29:34.690971",
+    "customer_id": "TXN-022934",
+    "model_version": "v1.0",
+    "fraud_probability": 0.0912,
+    "decision": "NO_ACTION",
+    "signals_triggered": 0,
+    "reasons": [
+      "High transaction velocity indicating rapid fund movement",
+      "Transaction occurred during unusual hours"
+    ]
+  },
+  {
+    "time": "2026-03-28 02:34:28.079319",
+    "customer_id": "TXN-023428",
+    "model_version": "v1.0",
+    "fraud_probability": 0.0912,
+    "decision": "NO_ACTION",
+    "signals_triggered": 0,
+    "reasons": [
+      "High transaction velocity indicating rapid fund movement",
+      "Transaction occurred during unusual hours"
+    ]
+  },
+  {
+    "time": "2026-03-28 02:36:37.316205",
+    "customer_id": "TXN-023637",
+    "model_version": "v1.0",
+    "fraud_probability": 0.0997,
+    "decision": "NO_ACTION",
+    "signals_triggered": 0,
+    "reasons": [
+      "High transaction velocity indicating rapid fund movement",
+      "Transaction occurred during unusual hours"
+    ]
+  },
+  {
+    "event": "DECISION",
+    "time": "2026-03-28 03:09:44.312417",
+    "customer_id": "TXN-20260328-030944",
+    "model_version": "v1.0",
+    "fraud_probability": 0.0997,
+    "risk_score_pct": 9.97,
+    "decision": "NO_ACTION",
+    "signals_triggered": [],
+    "signal_count": 0,
+    "reasons": [
+      "High transaction velocity indicating rapid fund movement",
+      "Transaction occurred during unusual hours"
+    ],
+    "analyst": "Sarah Chen",
+    "top_features": [
+      {
+        "feature": "foreign_txn",
+        "importance": 0.0926,
+        "value": 2.0
+      },
+      {
+        "feature": "velocity_score",
+        "importance": 0.0777,
+        "value": 6.0
+      },
+      {
+        "feature": "txn_freq",
+        "importance": 0.0641,
+        "value": 15.0
+      },
+      {
+        "feature": "offshore_score",
+        "importance": 0.0397,
+        "value": 0.1
+      },
+      {
+        "feature": "salary_vs_amount",
+        "importance": 0.0386,
+        "value": 2.5
+      },
+      {
+        "feature": "velocity_amount_ratio",
+        "importance": 0.0357,
+        "value": 0.01
+      },
+      {
+        "feature": "crypto_ratio",
+        "importance": 0.03,
+        "value": 0.0
+      },
+      {
+        "feature": "user_avg_amount",
+        "importance": 0.0297,
+        "value": 150000.0
+      },
+      {
+        "feature": "occupation_Business",
+        "importance": 0.0238,
+        "value": 1.0
+      },
+      {
+        "feature": "counterparty_Unknown",
+        "importance": 0.0235,
+        "value": 0.0
+      }
+    ],
+    "txn_snapshot": {
+      "amount": 500000.0,
+      "velocity_score": 6.0,
+      "txn_freq": 15,
+      "behavior_deviation": 1.5,
+      "layering_score": 0.3,
+      "smurfing_score": 0.2,
+      "offshore_score": 0.1
+    }
+  },
+  {
+    "event": "DECISION",
+    "time": "2026-03-28 03:16:42.791463",
+    "customer_id": "TXN-20260328-031642",
+    "model_version": "v1.0",
+    "fraud_probability": 0.0997,
+    "risk_score_pct": 9.97,
+    "decision": "NO_ACTION",
+    "signals_triggered": [],
+    "signal_count": 0,
+    "reasons": [
+      "High transaction velocity indicating rapid fund movement",
+      "Transaction occurred during unusual hours"
+    ],
+    "analyst": "Sarah Chen",
+    "top_features": [
+      {
+        "feature": "foreign_txn",
+        "importance": 0.0926,
+        "value": 2.0
+      },
+      {
+        "feature": "velocity_score",
+        "importance": 0.0777,
+        "value": 6.0
+      },
+      {
+        "feature": "txn_freq",
+        "importance": 0.0641,
+        "value": 15.0
+      },
+      {
+        "feature": "offshore_score",
+        "importance": 0.0397,
+        "value": 0.1
+      },
+      {
+        "feature": "salary_vs_amount",
+        "importance": 0.0386,
+        "value": 2.5
+      },
+      {
+        "feature": "velocity_amount_ratio",
+        "importance": 0.0357,
+        "value": 0.01
+      },
+      {
+        "feature": "crypto_ratio",
+        "importance": 0.03,
+        "value": 0.0
+      },
+      {
+        "feature": "user_avg_amount",
+        "importance": 0.0297,
+        "value": 150000.0
+      },
+      {
+        "feature": "occupation_Business",
+        "importance": 0.0238,
+        "value": 1.0
+      },
+      {
+        "feature": "counterparty_Unknown",
+        "importance": 0.0235,
+        "value": 0.0
+      }
+    ],
+    "txn_snapshot": {
+      "amount": 500000.0,
+      "velocity_score": 6.0,
+      "txn_freq": 15,
+      "behavior_deviation": 1.5,
+      "layering_score": 0.3,
+      "smurfing_score": 0.2,
+      "offshore_score": 0.1
+    }
+  },
+  {
+    "event": "DECISION",
+    "time": "2026-03-28 03:18:55.757805",
+    "customer_id": "TXN-20260328-031855",
+    "model_version": "v1.0",
+    "fraud_probability": 0.0997,
+    "risk_score_pct": 9.97,
+    "decision": "NO_ACTION",
+    "signals_triggered": [],
+    "signal_count": 0,
+    "reasons": [
+      "High transaction velocity indicating rapid fund movement",
+      "Transaction occurred during unusual hours"
+    ],
+    "analyst": "Sarah Chen",
+    "top_features": [
+      {
+        "feature": "foreign_txn",
+        "importance": 0.0926,
+        "value": 2.0
+      },
+      {
+        "feature": "velocity_score",
+        "importance": 0.0777,
+        "value": 6.0
+      },
+      {
+        "feature": "txn_freq",
+        "importance": 0.0641,
+        "value": 15.0
+      },
+      {
+        "feature": "offshore_score",
+        "importance": 0.0397,
+        "value": 0.1
+      },
+      {
+        "feature": "salary_vs_amount",
+        "importance": 0.0386,
+        "value": 2.5
+      },
+      {
+        "feature": "velocity_amount_ratio",
+        "importance": 0.0357,
+        "value": 0.01
+      },
+      {
+        "feature": "crypto_ratio",
+        "importance": 0.03,
+        "value": 0.0
+      },
+      {
+        "feature": "user_avg_amount",
+        "importance": 0.0297,
+        "value": 150000.0
+      },
+      {
+        "feature": "occupation_Business",
+        "importance": 0.0238,
+        "value": 1.0
+      },
+      {
+        "feature": "counterparty_Unknown",
+        "importance": 0.0235,
+        "value": 0.0
+      }
+    ],
+    "txn_snapshot": {
+      "amount": 500000.0,
+      "velocity_score": 6.0,
+      "txn_freq": 15,
+      "behavior_deviation": 1.5,
+      "layering_score": 0.3,
+      "smurfing_score": 0.2,
+      "offshore_score": 0.1
+    }
+  },
+  {
+    "event": "DECISION",
+    "time": "2026-03-28 03:22:53.968649",
+    "customer_id": "TXN-20260328-032253",
+    "model_version": "v1.0",
+    "fraud_probability": 0.0997,
+    "risk_score_pct": 9.97,
+    "decision": "NO_ACTION",
+    "signals_triggered": [],
+    "signal_count": 0,
+    "reasons": [
+      "High transaction velocity indicating rapid fund movement",
+      "Transaction occurred during unusual hours"
+    ],
+    "analyst": "Sarah Chen",
+    "top_features": [
+      {
+        "feature": "foreign_txn",
+        "importance": 0.0926,
+        "value": 2.0
+      },
+      {
+        "feature": "velocity_score",
+        "importance": 0.0777,
+        "value": 6.0
+      },
+      {
+        "feature": "txn_freq",
+        "importance": 0.0641,
+        "value": 15.0
+      },
+      {
+        "feature": "offshore_score",
+        "importance": 0.0397,
+        "value": 0.1
+      },
+      {
+        "feature": "salary_vs_amount",
+        "importance": 0.0386,
+        "value": 2.5
+      },
+      {
+        "feature": "velocity_amount_ratio",
+        "importance": 0.0357,
+        "value": 0.01
+      },
+      {
+        "feature": "crypto_ratio",
+        "importance": 0.03,
+        "value": 0.0
+      },
+      {
+        "feature": "user_avg_amount",
+        "importance": 0.0297,
+        "value": 150000.0
+      },
+      {
+        "feature": "occupation_Business",
+        "importance": 0.0238,
+        "value": 1.0
+      },
+      {
+        "feature": "counterparty_Unknown",
+        "importance": 0.0235,
+        "value": 0.0
+      }
+    ],
+    "txn_snapshot": {
+      "amount": 500000.0,
+      "velocity_score": 6.0,
+      "txn_freq": 15,
+      "behavior_deviation": 1.5,
+      "layering_score": 0.3,
+      "smurfing_score": 0.2,
+      "offshore_score": 0.1
+    }
+  },
+  {
+    "event": "HUMAN_EDIT",
+    "time": "2026-03-28 03:23:20.261802",
+    "customer_id": "TXN-20260328-032253",
+    "analyst": "Sarah Chen",
+    "section": "conclusion",
+    "original": "On the basis of the multi-signal assessment conducted by the SentinelAI AML platform, the subject transaction presents a fraud probability score of 10.0% and has triggered a total of 2 distinct risk indicators. The fraud typology is classified as 'General Financial Fraud' and the inferred subject intent is 'Negligent'.\n\nThe system recommendation is: SAFE. The transaction does not currently meet the threshold for mandatory SAR filing. Continued monitoring of the account is recommended given the moderate risk signals observed.\n\nRecommended immediate actions:\n  1. Temporarily restrict account activity\n  2. Immediate investigation required\n\nThis report should be reviewed by a senior compliance officer prior to submission. All supporting transaction data, model output, and audit logs are retained in the SentinelAI platform and are available for regulatory inspection upon request. Filing, if required, should be completed within the institution's mandated reporting window.",
+    "edited": "Based on the analysis of transaction patterns, the deliberate structuring of deposits below the CTR threshold, and the subsequent movement of funds to a high-risk jurisdiction, this activity is being reported as suspicious. The institution recommends continued monitoring and potential account restrictions pending further investigation. Manvi Mishra ko neend aa rhi\\.",
+    "char_delta": -612
+  },
+  {
+    "event": "DECISION",
+    "time": "2026-03-28 03:24:22.069288",
+    "customer_id": "TXN-20260328-032422",
+    "model_version": "v1.0",
+    "fraud_probability": 0.0815,
+    "risk_score_pct": 8.15,
+    "decision": "NO_ACTION",
+    "signals_triggered": [],
+    "signal_count": 0,
+    "reasons": [
+      "Transaction amount significantly higher than customer's usual pattern",
+      "High transaction velocity indicating rapid fund movement",
+      "Transaction occurred during unusual hours"
+    ],
+    "analyst": "Sarah Chen",
+    "top_features": [
+      {
+        "feature": "foreign_txn",
+        "importance": 0.0926,
+        "value": 2.0
+      },
+      {
+        "feature": "velocity_score",
+        "importance": 0.0777,
+        "value": 6.0
+      },
+      {
+        "feature": "txn_freq",
+        "importance": 0.0641,
+        "value": 15.0
+      },
+      {
+        "feature": "offshore_score",
+        "importance": 0.0397,
+        "value": 0.1
+      },
+      {
+        "feature": "salary_vs_amount",
+        "importance": 0.0386,
+        "value": 2.5
+      },
+      {
+        "feature": "velocity_amount_ratio",
+        "importance": 0.0357,
+        "value": 0.01
+      },
+      {
+        "feature": "crypto_ratio",
+        "importance": 0.03,
+        "value": 0.0
+      },
+      {
+        "feature": "user_avg_amount",
+        "importance": 0.0297,
+        "value": 150000.0
+      },
+      {
+        "feature": "occupation_Business",
+        "importance": 0.0238,
+        "value": 1.0
+      },
+      {
+        "feature": "counterparty_Unknown",
+        "importance": 0.0235,
+        "value": 0.0
+      }
+    ],
+    "txn_snapshot": {
+      "amount": 88880000.0,
+      "velocity_score": 6.0,
+      "txn_freq": 15,
+      "behavior_deviation": 1.5,
+      "layering_score": 0.3,
+      "smurfing_score": 0.2,
+      "offshore_score": 0.1
+    }
+  },
+  {
+    "event": "HUMAN_EDIT",
+    "time": "2026-03-28 03:26:45.244834",
+    "customer_id": null,
+    "analyst": "Sarah Chen",
+    "section": "conclusion",
+    "original": "",
+    "edited": "Based on the analysis of transaction patterns, the deliberate structuring of deposits below the CTR threshold, and the subsequent movement of funds to a high-risk jurisdiction, this activity is being reported as suspicious. The institution recommends continued monitoring and potential account restrictions pending further investigation.",
+    "char_delta": 337
+  },
+  {
+    "event": "DECISION",
+    "time": "2026-03-28 03:26:50.692373",
+    "customer_id": "TXN-20260328-032650",
+    "model_version": "v1.0",
+    "fraud_probability": 0.0997,
+    "risk_score_pct": 9.97,
+    "decision": "NO_ACTION",
+    "signals_triggered": [],
+    "signal_count": 0,
+    "reasons": [
+      "High transaction velocity indicating rapid fund movement",
+      "Transaction occurred during unusual hours"
+    ],
+    "analyst": "Sarah Chen",
+    "top_features": [
+      {
+        "feature": "foreign_txn",
+        "importance": 0.0926,
+        "value": 2.0
+      },
+      {
+        "feature": "velocity_score",
+        "importance": 0.0777,
+        "value": 6.0
+      },
+      {
+        "feature": "txn_freq",
+        "importance": 0.0641,
+        "value": 15.0
+      },
+      {
+        "feature": "offshore_score",
+        "importance": 0.0397,
+        "value": 0.1
+      },
+      {
+        "feature": "salary_vs_amount",
+        "importance": 0.0386,
+        "value": 2.5
+      },
+      {
+        "feature": "velocity_amount_ratio",
+        "importance": 0.0357,
+        "value": 0.01
+      },
+      {
+        "feature": "crypto_ratio",
+        "importance": 0.03,
+        "value": 0.0
+      },
+      {
+        "feature": "user_avg_amount",
+        "importance": 0.0297,
+        "value": 150000.0
+      },
+      {
+        "feature": "occupation_Business",
+        "importance": 0.0238,
+        "value": 1.0
+      },
+      {
+        "feature": "counterparty_Unknown",
+        "importance": 0.0235,
+        "value": 0.0
+      }
+    ],
+    "txn_snapshot": {
+      "amount": 500000.0,
+      "velocity_score": 6.0,
+      "txn_freq": 15,
+      "behavior_deviation": 1.5,
+      "layering_score": 0.3,
+      "smurfing_score": 0.2,
+      "offshore_score": 0.1
+    }
+  },
+  {
+    "event": "DECISION",
+    "time": "2026-03-28 03:32:39.582456",
+    "customer_id": "TXN-20260328-033239",
+    "model_version": "v1.0",
+    "fraud_probability": 0.0815,
+    "risk_score_pct": 8.15,
+    "decision": "NO_ACTION",
+    "signals_triggered": [],
+    "signal_count": 0,
+    "reasons": [
+      "High transaction velocity indicating rapid fund movement",
+      "Transaction occurred during unusual hours"
+    ],
+    "analyst": "Sarah Chen",
+    "top_features": [
+      {
+        "feature": "foreign_txn",
+        "importance": 0.0926,
+        "value": 2.0
+      },
+      {
+        "feature": "velocity_score",
+        "importance": 0.0777,
+        "value": 6.0
+      },
+      {
+        "feature": "txn_freq",
+        "importance": 0.0641,
+        "value": 15.0
+      },
+      {
+        "feature": "offshore_score",
+        "importance": 0.0397,
+        "value": 0.1
+      },
+      {
+        "feature": "salary_vs_amount",
+        "importance": 0.0386,
+        "value": 2.5
+      },
+      {
+        "feature": "velocity_amount_ratio",
+        "importance": 0.0357,
+        "value": 0.01
+      },
+      {
+        "feature": "crypto_ratio",
+        "importance": 0.03,
+        "value": 0.0
+      },
+      {
+        "feature": "user_avg_amount",
+        "importance": 0.0297,
+        "value": 150000.0
+      },
+      {
+        "feature": "occupation_Business",
+        "importance": 0.0238,
+        "value": 1.0
+      },
+      {
+        "feature": "counterparty_Unknown",
+        "importance": 0.0235,
+        "value": 0.0
+      }
+    ],
+    "txn_snapshot": {
+      "amount": 888000.0,
+      "velocity_score": 6.0,
+      "txn_freq": 15,
+      "behavior_deviation": 1.5,
+      "layering_score": 0.3,
+      "smurfing_score": 0.2,
+      "offshore_score": 0.1
+    }
+  },
+  {
+    "event": "HUMAN_EDIT",
+    "time": "2026-03-28 03:33:27.016597",
+    "customer_id": "TXN-20260328-033239",
+    "analyst": "Sarah Chen",
+    "section": "conclusion",
+    "original": "On the basis of the multi-signal assessment conducted by the SentinelAI AML platform, the subject transaction presents a fraud probability score of 8.1% and has triggered a total of 2 distinct risk indicators. The fraud typology is classified as 'General Financial Fraud' and the inferred subject intent is 'Negligent'.\n\nThe system recommendation is: SAFE. The transaction does not currently meet the threshold for mandatory SAR filing. Continued monitoring of the account is recommended given the moderate risk signals observed.\n\nRecommended immediate actions:\n  1. Monitor account for further suspicious behavior\n  2. Verify transaction with customer\n\nThis report should be reviewed by a senior compliance officer prior to submission. All supporting transaction data, model output, and audit logs are retained in the SentinelAI platform and are available for regulatory inspection upon request. Filing, if required, should be completed within the institution's mandated reporting window.",
+    "edited": "On the basis of the multi-signal assessment conducted by the SentinelAI AML platform, the subject transaction presents a fraud probability score of 8.1% and has triggered a total of 2 distinct risk indicators. The fraud typology is classified as 'General Financial Fraud' and the inferred subject intent is 'Negligent'.\n\nThe system recommendation is: SAFE. The transaction does not currently meet the threshold for mandatory SAR filing. Continued monitoring of the account is recommended given the moderate risk signals observed.\n\nRecommended immediate actions:\n  1. Monitor account for further suspicious behavior\n  2. Verify transaction with customer\n\nThis report should be reviewed by a senior compliance officer prior to submission. All supporting transaction data, model output, and audit logs are retained in the SentinelAI platform and are available for regulatory inspection upon request. Filing, if required, should be completed within the institution's mandated reporting window. Manvi Mishra ko neend aa rhi >~<",
+    "char_delta": 33
+  },
+  {
+    "event": "DECISION",
+    "time": "2026-03-28 04:11:29.382145",
+    "customer_id": "TXN-20260328-041129",
+    "model_version": "v1.0",
+    "fraud_probability": 0.0997,
+    "risk_score_pct": 9.97,
+    "decision": "NO_ACTION",
+    "signals_triggered": [],
+    "signal_count": 0,
+    "reasons": [
+      "High transaction velocity indicating rapid fund movement",
+      "Transaction occurred during unusual hours"
+    ],
+    "analyst": "Sarah Chen",
+    "top_features": [
+      {
+        "feature": "foreign_txn",
+        "importance": 0.0926,
+        "value": 2.0
+      },
+      {
+        "feature": "velocity_score",
+        "importance": 0.0777,
+        "value": 6.0
+      },
+      {
+        "feature": "txn_freq",
+        "importance": 0.0641,
+        "value": 15.0
+      },
+      {
+        "feature": "offshore_score",
+        "importance": 0.0397,
+        "value": 0.1
+      },
+      {
+        "feature": "salary_vs_amount",
+        "importance": 0.0386,
+        "value": 2.5
+      },
+      {
+        "feature": "velocity_amount_ratio",
+        "importance": 0.0357,
+        "value": 0.01
+      },
+      {
+        "feature": "crypto_ratio",
+        "importance": 0.03,
+        "value": 0.0
+      },
+      {
+        "feature": "user_avg_amount",
+        "importance": 0.0297,
+        "value": 150000.0
+      },
+      {
+        "feature": "occupation_Business",
+        "importance": 0.0238,
+        "value": 1.0
+      },
+      {
+        "feature": "counterparty_Unknown",
+        "importance": 0.0235,
+        "value": 0.0
+      }
+    ],
+    "txn_snapshot": {
+      "amount": 500000.0,
+      "velocity_score": 6.0,
+      "txn_freq": 15,
+      "behavior_deviation": 1.5,
+      "layering_score": 0.3,
+      "smurfing_score": 0.2,
+      "offshore_score": 0.1
+    }
+  },
+  {
+    "event": "DECISION",
+    "time": "2026-03-28 04:17:39.443547",
+    "customer_id": "TXN-20260328-041739",
+    "model_version": "v1.0",
+    "fraud_probability": 0.0997,
+    "risk_score_pct": 9.97,
+    "decision": "NO_ACTION",
+    "signals_triggered": [],
+    "signal_count": 0,
+    "reasons": [
+      "High transaction velocity indicating rapid fund movement",
+      "Transaction occurred during unusual hours"
+    ],
+    "analyst": "Sarah Chen",
+    "top_features": [
+      {
+        "feature": "foreign_txn",
+        "importance": 0.0926,
+        "value": 2.0
+      },
+      {
+        "feature": "velocity_score",
+        "importance": 0.0777,
+        "value": 6.0
+      },
+      {
+        "feature": "txn_freq",
+        "importance": 0.0641,
+        "value": 15.0
+      },
+      {
+        "feature": "offshore_score",
+        "importance": 0.0397,
+        "value": 0.1
+      },
+      {
+        "feature": "salary_vs_amount",
+        "importance": 0.0386,
+        "value": 2.5
+      },
+      {
+        "feature": "velocity_amount_ratio",
+        "importance": 0.0357,
+        "value": 0.01
+      },
+      {
+        "feature": "crypto_ratio",
+        "importance": 0.03,
+        "value": 0.0
+      },
+      {
+        "feature": "user_avg_amount",
+        "importance": 0.0297,
+        "value": 150000.0
+      },
+      {
+        "feature": "occupation_Business",
+        "importance": 0.0238,
+        "value": 1.0
+      },
+      {
+        "feature": "counterparty_Unknown",
+        "importance": 0.0235,
+        "value": 0.0
+      }
+    ],
+    "txn_snapshot": {
+      "amount": 500000.0,
+      "velocity_score": 6.0,
+      "txn_freq": 15,
+      "behavior_deviation": 1.5,
+      "layering_score": 0.3,
+      "smurfing_score": 0.2,
+      "offshore_score": 0.1
+    }
+  },
+  {
+    "event": "APPROVAL",
+    "time": "2026-03-28 04:17:46.131112",
+    "customer_id": "TXN-20260328-041739",
+    "analyst": "Sarah Chen",
+    "decision": "NO_ACTION",
+    "narrative_snapshot": {
+      "introduction": "This Suspicious Activity Report (SAR) has been prepared by the SentinelAI AML Compliance Platform following a fully automated multi-signal risk assessment conducted on March 28, 2026. The assessment was triggered by a transaction originating from a customer classified under the 'Business' occupational segment, executed via the 'Unknown' channel, involving a counterparty entity categorised as 'Family'.\n\nThe SentinelAI machine-learning engine assigned a fraud probability score of 10.0%, which exceeds the institution's established alert threshold. This score was derived from a gradient-boosted (XGBoost) model trained on historical labelled transaction data encompassing 47 behavioural, network, and contextual features. The resulting risk classification is: LOW RISK — no immediate action required.\n\nThe primary fraud typology identified is 'General Financial Fraud', and the inferred actor intent is 'Negligent'. This report documents all material findings and provides a structured audit trail for regulatory review in accordance with applicable AML/CFT obligations.",
+      "customerProfile": "The subject customer is profiled as a 'Business' with transactions conducted predominantly through the 'Unknown' channel. The customer's transaction in focus was directed to a counterparty entity of category 'Family' (country/region: Domestic), which carries an assigned counterparty risk score of 10. Counterparty categories such as 'Shell' and 'Unknown' are associated with elevated anonymity and obfuscation risk under institutional typology guidelines.\n\nThe customer's persona-based fraud risk index is 0.00 (scale 0–1), and the geographic location risk index is 0.00. The salary-to-transaction amount ratio is recorded at 2.50x, which is within a moderate range relative to expected income levels.\n\nThe inferred actor intent for this subject is 'Negligent'. A 'Negligent' classification suggests the customer may have inadvertently participated in suspicious activity without direct criminal intent, though regulatory reporting obligations still apply.",
+      "transactionAnalysis": "The transaction under review involved an amount of NGN 500,000.00, executed outside regular business hours (night-time transaction). Transactions conducted outside business hours or on weekends are statistically associated with a higher incidence of fraud and reduced oversight in manual controls.\n\nTransaction velocity analysis reveals a velocity score of 6.0, with 15 transactions recorded in the preceding 30-day window. Transaction frequency is within acceptable monthly parameters. The behavioural deviation index is 1.50x, representing the extent to which current spending deviates from the customer's established historical baseline. \n\nPattern-based scoring has produced the following risk indicators: Layering Score 0.3 (threshold: 0.5), Smurfing/Structuring Score 0.2 (threshold: 0.5), Offshore Routing Score 0.1 (threshold: 0.5), and Burst Activity Score 0.4 (threshold: 0.5). \n\nThe subject has recorded 2 cross-border or foreign transactions. ",
+      "suspiciousIndicators": "The following risk indicators were identified during the automated assessment. Each indicator has been evaluated against the institution's rule-based thresholds and the model's feature importance rankings:\n\n• High transaction velocity indicating rapid fund movement\n  — Velocity score of 6.0 reflects rapid successive transactions, consistent with layering or structuring schemes.\n\n• Transaction occurred during unusual hours\n  — The transaction was initiated outside regular business hours (night-time transaction), outside of normal monitored periods, reducing real-time oversight.\n\nThe network risk score of 90.0 is within acceptable network risk parameters, though the account should continue to be monitored.",
+      "conclusion": "On the basis of the multi-signal assessment conducted by the SentinelAI AML platform, the subject transaction presents a fraud probability score of 10.0% and has triggered a total of 2 distinct risk indicators. The fraud typology is classified as 'General Financial Fraud' and the inferred subject intent is 'Negligent'.\n\nThe system recommendation is: SAFE. The transaction does not currently meet the threshold for mandatory SAR filing. Continued monitoring of the account is recommended given the moderate risk signals observed.\n\nRecommended immediate actions:\n  1. Escalate case to compliance team\n  2. Immediate investigation required\n\nThis report should be reviewed by a senior compliance officer prior to submission. All supporting transaction data, model output, and audit logs are retained in the SentinelAI platform and are available for regulatory inspection upon request. Filing, if required, should be completed within the institution's mandated reporting window.",
+      "_prob": 0.09974020719528198,
+      "_decision": "NO_ACTION",
+      "_intent": "Negligent",
+      "_typology": "General Financial Fraud"
+    }
+  },
+  {
+    "event": "DECISION",
+    "time": "2026-03-28 18:56:33.053459",
+    "customer_id": "TXN-20260328-185633",
+    "model_version": "v1.0",
+    "fraud_probability": 0.0147,
+    "risk_score_pct": 1.47,
+    "decision": "NO_ACTION",
+    "signals_triggered": [],
+    "signal_count": 0,
+    "reasons": [
+      "High transaction velocity indicating rapid fund movement"
+    ],
+    "analyst": "system",
+    "top_features": [
+      {
+        "feature": "foreign_txn",
+        "importance": 0.0926,
+        "value": 0.0
+      },
+      {
+        "feature": "velocity_score",
+        "importance": 0.0777,
+        "value": 40.0
+      },
+      {
+        "feature": "txn_freq",
+        "importance": 0.0641,
+        "value": 0.0
+      },
+      {
+        "feature": "offshore_score",
+        "importance": 0.0397,
+        "value": 0.0
+      },
+      {
+        "feature": "salary_vs_amount",
+        "importance": 0.0386,
+        "value": 0.0
+      },
+      {
+        "feature": "velocity_amount_ratio",
+        "importance": 0.0357,
+        "value": 0.0
+      },
+      {
+        "feature": "crypto_ratio",
+        "importance": 0.03,
+        "value": 0.0
+      },
+      {
+        "feature": "user_avg_amount",
+        "importance": 0.0297,
+        "value": 0.0
+      },
+      {
+        "feature": "occupation_Business",
+        "importance": 0.0238,
+        "value": 0.0
+      },
+      {
+        "feature": "counterparty_Unknown",
+        "importance": 0.0235,
+        "value": 0.0
+      }
+    ],
+    "txn_snapshot": {
+      "amount": 0.0,
+      "velocity_score": 40.0,
+      "txn_freq": 0.0,
+      "behavior_deviation": 0.0,
+      "layering_score": 0.0,
+      "smurfing_score": 0.0,
+      "offshore_score": 0.0
+    }
+  },
+  {
+    "event": "DECISION",
+    "time": "2026-03-28 18:56:35.924745",
+    "customer_id": "TXN-20260328-185635",
+    "model_version": "v1.0",
+    "fraud_probability": 0.0147,
+    "risk_score_pct": 1.47,
+    "decision": "NO_ACTION",
+    "signals_triggered": [],
+    "signal_count": 0,
+    "reasons": [
+      "High transaction velocity indicating rapid fund movement"
+    ],
+    "analyst": "system",
+    "top_features": [
+      {
+        "feature": "foreign_txn",
+        "importance": 0.0926,
+        "value": 0.0
+      },
+      {
+        "feature": "velocity_score",
+        "importance": 0.0777,
+        "value": 40.0
+      },
+      {
+        "feature": "txn_freq",
+        "importance": 0.0641,
+        "value": 0.0
+      },
+      {
+        "feature": "offshore_score",
+        "importance": 0.0397,
+        "value": 0.0
+      },
+      {
+        "feature": "salary_vs_amount",
+        "importance": 0.0386,
+        "value": 0.0
+      },
+      {
+        "feature": "velocity_amount_ratio",
+        "importance": 0.0357,
+        "value": 0.0
+      },
+      {
+        "feature": "crypto_ratio",
+        "importance": 0.03,
+        "value": 0.0
+      },
+      {
+        "feature": "user_avg_amount",
+        "importance": 0.0297,
+        "value": 0.0
+      },
+      {
+        "feature": "occupation_Business",
+        "importance": 0.0238,
+        "value": 0.0
+      },
+      {
+        "feature": "counterparty_Unknown",
+        "importance": 0.0235,
+        "value": 0.0
+      }
+    ],
+    "txn_snapshot": {
+      "amount": 0.0,
+      "velocity_score": 40.0,
+      "txn_freq": 0.0,
+      "behavior_deviation": 0.0,
+      "layering_score": 0.0,
+      "smurfing_score": 0.0,
+      "offshore_score": 0.0
+    }
+  },
+  {
+    "event": "DECISION",
+    "time": "2026-03-28 19:23:24.443357",
+    "customer_id": "c1",
+    "model_version": "v1.0",
+    "fraud_probability": 0.0128,
+    "risk_score_pct": 1.28,
+    "decision": "NO_ACTION",
+    "signals_triggered": [],
+    "signal_count": 0,
+    "reasons": [
+      "High transaction velocity indicating rapid fund movement"
+    ],
+    "analyst": "system",
+    "top_features": [
+      {
+        "feature": "foreign_txn",
+        "importance": 0.0926,
+        "value": 0.0
+      },
+      {
+        "feature": "velocity_score",
+        "importance": 0.0777,
+        "value": 6.0
+      },
+      {
+        "feature": "txn_freq",
+        "importance": 0.0641,
+        "value": 0.0
+      },
+      {
+        "feature": "offshore_score",
+        "importance": 0.0397,
+        "value": 0.0
+      },
+      {
+        "feature": "salary_vs_amount",
+        "importance": 0.0386,
+        "value": 0.0
+      },
+      {
+        "feature": "velocity_amount_ratio",
+        "importance": 0.0357,
+        "value": 0.0001
+      },
+      {
+        "feature": "crypto_ratio",
+        "importance": 0.03,
+        "value": 0.0
+      },
+      {
+        "feature": "user_avg_amount",
+        "importance": 0.0297,
+        "value": 0.0
+      },
+      {
+        "feature": "occupation_Business",
+        "importance": 0.0238,
+        "value": 0.0
+      },
+      {
+        "feature": "counterparty_Unknown",
+        "importance": 0.0235,
+        "value": 0.0
+      }
+    ],
+    "txn_snapshot": {
+      "amount": 92000.0,
+      "velocity_score": 6.0,
+      "txn_freq": 0.0,
+      "behavior_deviation": 0.0,
+      "layering_score": 0.0,
+      "smurfing_score": 0.0,
+      "offshore_score": 0.0
+    }
+  },
+  {
+    "event": "DECISION",
+    "time": "2026-03-28 19:23:42.579843",
+    "customer_id": "c1",
+    "model_version": "v1.0",
+    "fraud_probability": 0.0128,
+    "risk_score_pct": 1.28,
+    "decision": "NO_ACTION",
+    "signals_triggered": [],
+    "signal_count": 0,
+    "reasons": [
+      "High transaction velocity indicating rapid fund movement"
+    ],
+    "analyst": "system",
+    "top_features": [
+      {
+        "feature": "foreign_txn",
+        "importance": 0.0926,
+        "value": 0.0
+      },
+      {
+        "feature": "velocity_score",
+        "importance": 0.0777,
+        "value": 6.0
+      },
+      {
+        "feature": "txn_freq",
+        "importance": 0.0641,
+        "value": 0.0
+      },
+      {
+        "feature": "offshore_score",
+        "importance": 0.0397,
+        "value": 0.0
+      },
+      {
+        "feature": "salary_vs_amount",
+        "importance": 0.0386,
+        "value": 0.0
+      },
+      {
+        "feature": "velocity_amount_ratio",
+        "importance": 0.0357,
+        "value": 0.0001
+      },
+      {
+        "feature": "crypto_ratio",
+        "importance": 0.03,
+        "value": 0.0
+      },
+      {
+        "feature": "user_avg_amount",
+        "importance": 0.0297,
+        "value": 0.0
+      },
+      {
+        "feature": "occupation_Business",
+        "importance": 0.0238,
+        "value": 0.0
+      },
+      {
+        "feature": "counterparty_Unknown",
+        "importance": 0.0235,
+        "value": 0.0
+      }
+    ],
+    "txn_snapshot": {
+      "amount": 92000.0,
+      "velocity_score": 6.0,
+      "txn_freq": 0.0,
+      "behavior_deviation": 0.0,
+      "layering_score": 0.0,
+      "smurfing_score": 0.0,
+      "offshore_score": 0.0
+    }
+  },
+  {
+    "event": "DECISION",
+    "time": "2026-03-28 19:24:58.727258",
+    "customer_id": "c1",
+    "model_version": "v1.0",
+    "fraud_probability": 0.0128,
+    "risk_score_pct": 1.28,
+    "decision": "NO_ACTION",
+    "signals_triggered": [],
+    "signal_count": 0,
+    "reasons": [
+      "High transaction velocity indicating rapid fund movement"
+    ],
+    "analyst": "system",
+    "top_features": [
+      {
+        "feature": "foreign_txn",
+        "importance": 0.0926,
+        "value": 0.0
+      },
+      {
+        "feature": "velocity_score",
+        "importance": 0.0777,
+        "value": 6.0
+      },
+      {
+        "feature": "txn_freq",
+        "importance": 0.0641,
+        "value": 0.0
+      },
+      {
+        "feature": "offshore_score",
+        "importance": 0.0397,
+        "value": 0.0
+      },
+      {
+        "feature": "salary_vs_amount",
+        "importance": 0.0386,
+        "value": 0.0
+      },
+      {
+        "feature": "velocity_amount_ratio",
+        "importance": 0.0357,
+        "value": 0.0001
+      },
+      {
+        "feature": "crypto_ratio",
+        "importance": 0.03,
+        "value": 0.0
+      },
+      {
+        "feature": "user_avg_amount",
+        "importance": 0.0297,
+        "value": 0.0
+      },
+      {
+        "feature": "occupation_Business",
+        "importance": 0.0238,
+        "value": 0.0
+      },
+      {
+        "feature": "counterparty_Unknown",
+        "importance": 0.0235,
+        "value": 0.0
+      }
+    ],
+    "txn_snapshot": {
+      "amount": 92000.0,
+      "velocity_score": 6.0,
+      "txn_freq": 0.0,
+      "behavior_deviation": 0.0,
+      "layering_score": 0.0,
+      "smurfing_score": 0.0,
+      "offshore_score": 0.0
+    }
+  },
+  {
+    "event": "DECISION",
+    "time": "2026-03-28 19:50:47.719112",
+    "customer_id": "c1",
+    "model_version": "v1.0",
+    "fraud_probability": 0.0128,
+    "risk_score_pct": 1.28,
+    "decision": "NO_ACTION",
+    "signals_triggered": [],
+    "signal_count": 0,
+    "reasons": [
+      "High transaction velocity indicating rapid fund movement"
+    ],
+    "analyst": "system",
+    "top_features": [
+      {
+        "feature": "foreign_txn",
+        "importance": 0.0926,
+        "value": 0.0
+      },
+      {
+        "feature": "velocity_score",
+        "importance": 0.0777,
+        "value": 6.0
+      },
+      {
+        "feature": "txn_freq",
+        "importance": 0.0641,
+        "value": 0.0
+      },
+      {
+        "feature": "offshore_score",
+        "importance": 0.0397,
+        "value": 0.0
+      },
+      {
+        "feature": "salary_vs_amount",
+        "importance": 0.0386,
+        "value": 0.0
+      },
+      {
+        "feature": "velocity_amount_ratio",
+        "importance": 0.0357,
+        "value": 0.0001
+      },
+      {
+        "feature": "crypto_ratio",
+        "importance": 0.03,
+        "value": 0.0
+      },
+      {
+        "feature": "user_avg_amount",
+        "importance": 0.0297,
+        "value": 0.0
+      },
+      {
+        "feature": "occupation_Business",
+        "importance": 0.0238,
+        "value": 0.0
+      },
+      {
+        "feature": "counterparty_Unknown",
+        "importance": 0.0235,
+        "value": 0.0
+      }
+    ],
+    "txn_snapshot": {
+      "amount": 92000.0,
+      "velocity_score": 6.0,
+      "txn_freq": 0.0,
+      "behavior_deviation": 0.0,
+      "layering_score": 0.0,
+      "smurfing_score": 0.0,
+      "offshore_score": 0.0
+    }
+  },
+  {
+    "event": "DECISION",
+    "time": "2026-03-28 21:52:25.234761",
+    "customer_id": "c1",
+    "model_version": "v1.0",
+    "fraud_probability": 0.0128,
+    "risk_score_pct": 1.28,
+    "decision": "NO_ACTION",
+    "signals_triggered": [],
+    "signal_count": 0,
+    "reasons": [
+      "High transaction velocity indicating rapid fund movement"
+    ],
+    "analyst": "system",
+    "top_features": [
+      {
+        "feature": "foreign_txn",
+        "importance": 0.0926,
+        "value": 0.0
+      },
+      {
+        "feature": "velocity_score",
+        "importance": 0.0777,
+        "value": 6.0
+      },
+      {
+        "feature": "txn_freq",
+        "importance": 0.0641,
+        "value": 0.0
+      },
+      {
+        "feature": "offshore_score",
+        "importance": 0.0397,
+        "value": 0.0
+      },
+      {
+        "feature": "salary_vs_amount",
+        "importance": 0.0386,
+        "value": 0.0
+      },
+      {
+        "feature": "velocity_amount_ratio",
+        "importance": 0.0357,
+        "value": 0.0001
+      },
+      {
+        "feature": "crypto_ratio",
+        "importance": 0.03,
+        "value": 0.0
+      },
+      {
+        "feature": "user_avg_amount",
+        "importance": 0.0297,
+        "value": 0.0
+      },
+      {
+        "feature": "occupation_Business",
+        "importance": 0.0238,
+        "value": 0.0
+      },
+      {
+        "feature": "counterparty_Unknown",
+        "importance": 0.0235,
+        "value": 0.0
+      }
+    ],
+    "txn_snapshot": {
+      "amount": 92000.0,
+      "velocity_score": 6.0,
+      "txn_freq": 0.0,
+      "behavior_deviation": 0.0,
+      "layering_score": 0.0,
+      "smurfing_score": 0.0,
+      "offshore_score": 0.0
+    }
+  },
+  {
+    "event": "DECISION",
+    "time": "2026-03-28 22:45:53.812803",
+    "customer_id": "c1",
+    "model_version": "v1.0",
+    "fraud_probability": 0.0125,
+    "risk_score_pct": 1.25,
+    "decision": "NO_ACTION",
+    "signals_triggered": [],
+    "signal_count": 0,
+    "reasons": [
+      "Multiple moderate risk indicators detected"
+    ],
+    "analyst": "system",
+    "top_features": [
+      {
+        "feature": "foreign_txn",
+        "importance": 0.0926,
+        "value": 0.0
+      },
+      {
+        "feature": "velocity_score",
+        "importance": 0.0777,
+        "value": 0.0
+      },
+      {
+        "feature": "txn_freq",
+        "importance": 0.0641,
+        "value": 0.0
+      },
+      {
+        "feature": "offshore_score",
+        "importance": 0.0397,
+        "value": 0.0
+      },
+      {
+        "feature": "salary_vs_amount",
+        "importance": 0.0386,
+        "value": 0.0
+      },
+      {
+        "feature": "velocity_amount_ratio",
+        "importance": 0.0357,
+        "value": 0.0
+      },
+      {
+        "feature": "crypto_ratio",
+        "importance": 0.03,
+        "value": 0.0
+      },
+      {
+        "feature": "user_avg_amount",
+        "importance": 0.0297,
+        "value": 0.0
+      },
+      {
+        "feature": "occupation_Business",
+        "importance": 0.0238,
+        "value": 0.0
+      },
+      {
+        "feature": "counterparty_Unknown",
+        "importance": 0.0235,
+        "value": 0.0
+      }
+    ],
+    "txn_snapshot": {
+      "amount": 0.0,
+      "velocity_score": 0.0,
+      "txn_freq": 0.0,
+      "behavior_deviation": 0.0,
+      "layering_score": 0.0,
+      "smurfing_score": 0.0,
+      "offshore_score": 0.0
+    }
+  },
+  {
+    "event": "DECISION",
+    "time": "2026-03-28 22:46:54.659636",
+    "customer_id": "c1",
+    "model_version": "v1.0",
+    "fraud_probability": 0.0125,
+    "risk_score_pct": 1.25,
+    "decision": "NO_ACTION",
+    "signals_triggered": [],
+    "signal_count": 0,
+    "reasons": [
+      "Multiple moderate risk indicators detected"
+    ],
+    "analyst": "system",
+    "top_features": [
+      {
+        "feature": "foreign_txn",
+        "importance": 0.0926,
+        "value": 0.0
+      },
+      {
+        "feature": "velocity_score",
+        "importance": 0.0777,
+        "value": 0.0
+      },
+      {
+        "feature": "txn_freq",
+        "importance": 0.0641,
+        "value": 0.0
+      },
+      {
+        "feature": "offshore_score",
+        "importance": 0.0397,
+        "value": 0.0
+      },
+      {
+        "feature": "salary_vs_amount",
+        "importance": 0.0386,
+        "value": 0.0
+      },
+      {
+        "feature": "velocity_amount_ratio",
+        "importance": 0.0357,
+        "value": 0.0
+      },
+      {
+        "feature": "crypto_ratio",
+        "importance": 0.03,
+        "value": 0.0
+      },
+      {
+        "feature": "user_avg_amount",
+        "importance": 0.0297,
+        "value": 0.0
+      },
+      {
+        "feature": "occupation_Business",
+        "importance": 0.0238,
+        "value": 0.0
+      },
+      {
+        "feature": "counterparty_Unknown",
+        "importance": 0.0235,
+        "value": 0.0
+      }
+    ],
+    "txn_snapshot": {
+      "amount": 0.0,
+      "velocity_score": 0.0,
+      "txn_freq": 0.0,
+      "behavior_deviation": 0.0,
+      "layering_score": 0.0,
+      "smurfing_score": 0.0,
+      "offshore_score": 0.0
+    }
+  },
+  {
+    "event": "DECISION",
+    "time": "2026-03-28 23:04:44.675346",
+    "customer_id": "KYC1005",
+    "model_version": "v1.0",
+    "fraud_probability": 0.0125,
+    "risk_score_pct": 1.25,
+    "decision": "NO_ACTION",
+    "signals_triggered": [],
+    "signal_count": 0,
+    "reasons": [
+      "Multiple moderate risk indicators detected"
+    ],
+    "analyst": "system",
+    "top_features": [
+      {
+        "feature": "foreign_txn",
+        "importance": 0.0926,
+        "value": 0.0
+      },
+      {
+        "feature": "velocity_score",
+        "importance": 0.0777,
+        "value": 0.0
+      },
+      {
+        "feature": "txn_freq",
+        "importance": 0.0641,
+        "value": 0.0
+      },
+      {
+        "feature": "offshore_score",
+        "importance": 0.0397,
+        "value": 0.0
+      },
+      {
+        "feature": "salary_vs_amount",
+        "importance": 0.0386,
+        "value": 0.0
+      },
+      {
+        "feature": "velocity_amount_ratio",
+        "importance": 0.0357,
+        "value": 0.0
+      },
+      {
+        "feature": "crypto_ratio",
+        "importance": 0.03,
+        "value": 0.0
+      },
+      {
+        "feature": "user_avg_amount",
+        "importance": 0.0297,
+        "value": 0.0
+      },
+      {
+        "feature": "occupation_Business",
+        "importance": 0.0238,
+        "value": 0.0
+      },
+      {
+        "feature": "counterparty_Unknown",
+        "importance": 0.0235,
+        "value": 0.0
+      }
+    ],
+    "txn_snapshot": {
+      "amount": 0.0,
+      "velocity_score": 0.0,
+      "txn_freq": 0.0,
+      "behavior_deviation": 0.0,
+      "layering_score": 0.0,
+      "smurfing_score": 0.0,
+      "offshore_score": 0.0
+    }
+  },
+  {
+    "event": "DECISION",
+    "time": "2026-03-28 23:05:22.580988",
+    "customer_id": "KYC1014",
+    "model_version": "v1.0",
+    "fraud_probability": 0.0125,
+    "risk_score_pct": 1.25,
+    "decision": "NO_ACTION",
+    "signals_triggered": [],
+    "signal_count": 0,
+    "reasons": [
+      "Multiple moderate risk indicators detected"
+    ],
+    "analyst": "system",
+    "top_features": [
+      {
+        "feature": "foreign_txn",
+        "importance": 0.0926,
+        "value": 0.0
+      },
+      {
+        "feature": "velocity_score",
+        "importance": 0.0777,
+        "value": 0.0
+      },
+      {
+        "feature": "txn_freq",
+        "importance": 0.0641,
+        "value": 0.0
+      },
+      {
+        "feature": "offshore_score",
+        "importance": 0.0397,
+        "value": 0.0
+      },
+      {
+        "feature": "salary_vs_amount",
+        "importance": 0.0386,
+        "value": 0.0
+      },
+      {
+        "feature": "velocity_amount_ratio",
+        "importance": 0.0357,
+        "value": 0.0
+      },
+      {
+        "feature": "crypto_ratio",
+        "importance": 0.03,
+        "value": 0.0
+      },
+      {
+        "feature": "user_avg_amount",
+        "importance": 0.0297,
+        "value": 0.0
+      },
+      {
+        "feature": "occupation_Business",
+        "importance": 0.0238,
+        "value": 0.0
+      },
+      {
+        "feature": "counterparty_Unknown",
+        "importance": 0.0235,
+        "value": 0.0
+      }
+    ],
+    "txn_snapshot": {
+      "amount": 0.0,
+      "velocity_score": 0.0,
+      "txn_freq": 0.0,
+      "behavior_deviation": 0.0,
+      "layering_score": 0.0,
+      "smurfing_score": 0.0,
+      "offshore_score": 0.0
+    }
+  },
+  {
+    "event": "DECISION",
+    "time": "2026-03-28 23:05:24.788412",
+    "customer_id": "KYC1014",
+    "model_version": "v1.0",
+    "fraud_probability": 0.0125,
+    "risk_score_pct": 1.25,
+    "decision": "NO_ACTION",
+    "signals_triggered": [],
+    "signal_count": 0,
+    "reasons": [
+      "Multiple moderate risk indicators detected"
+    ],
+    "analyst": "system",
+    "top_features": [
+      {
+        "feature": "foreign_txn",
+        "importance": 0.0926,
+        "value": 0.0
+      },
+      {
+        "feature": "velocity_score",
+        "importance": 0.0777,
+        "value": 0.0
+      },
+      {
+        "feature": "txn_freq",
+        "importance": 0.0641,
+        "value": 0.0
+      },
+      {
+        "feature": "offshore_score",
+        "importance": 0.0397,
+        "value": 0.0
+      },
+      {
+        "feature": "salary_vs_amount",
+        "importance": 0.0386,
+        "value": 0.0
+      },
+      {
+        "feature": "velocity_amount_ratio",
+        "importance": 0.0357,
+        "value": 0.0
+      },
+      {
+        "feature": "crypto_ratio",
+        "importance": 0.03,
+        "value": 0.0
+      },
+      {
+        "feature": "user_avg_amount",
+        "importance": 0.0297,
+        "value": 0.0
+      },
+      {
+        "feature": "occupation_Business",
+        "importance": 0.0238,
+        "value": 0.0
+      },
+      {
+        "feature": "counterparty_Unknown",
+        "importance": 0.0235,
+        "value": 0.0
+      }
+    ],
+    "txn_snapshot": {
+      "amount": 0.0,
+      "velocity_score": 0.0,
+      "txn_freq": 0.0,
+      "behavior_deviation": 0.0,
+      "layering_score": 0.0,
+      "smurfing_score": 0.0,
+      "offshore_score": 0.0
+    }
+  },
+  {
+    "event": "DECISION",
+    "time": "2026-03-28 23:05:31.423744",
+    "customer_id": "KYC1014",
+    "model_version": "v1.0",
+    "fraud_probability": 0.0125,
+    "risk_score_pct": 1.25,
+    "decision": "NO_ACTION",
+    "signals_triggered": [],
+    "signal_count": 0,
+    "reasons": [
+      "Multiple moderate risk indicators detected"
+    ],
+    "analyst": "system",
+    "top_features": [
+      {
+        "feature": "foreign_txn",
+        "importance": 0.0926,
+        "value": 0.0
+      },
+      {
+        "feature": "velocity_score",
+        "importance": 0.0777,
+        "value": 0.0
+      },
+      {
+        "feature": "txn_freq",
+        "importance": 0.0641,
+        "value": 0.0
+      },
+      {
+        "feature": "offshore_score",
+        "importance": 0.0397,
+        "value": 0.0
+      },
+      {
+        "feature": "salary_vs_amount",
+        "importance": 0.0386,
+        "value": 0.0
+      },
+      {
+        "feature": "velocity_amount_ratio",
+        "importance": 0.0357,
+        "value": 0.0
+      },
+      {
+        "feature": "crypto_ratio",
+        "importance": 0.03,
+        "value": 0.0
+      },
+      {
+        "feature": "user_avg_amount",
+        "importance": 0.0297,
+        "value": 0.0
+      },
+      {
+        "feature": "occupation_Business",
+        "importance": 0.0238,
+        "value": 0.0
+      },
+      {
+        "feature": "counterparty_Unknown",
+        "importance": 0.0235,
+        "value": 0.0
+      }
+    ],
+    "txn_snapshot": {
+      "amount": 0.0,
+      "velocity_score": 0.0,
+      "txn_freq": 0.0,
+      "behavior_deviation": 0.0,
+      "layering_score": 0.0,
+      "smurfing_score": 0.0,
+      "offshore_score": 0.0
+    }
+  },
+  {
+    "event": "DECISION",
+    "time": "2026-03-28 23:06:34.676011",
+    "customer_id": "KYC1019",
+    "model_version": "v1.0",
+    "fraud_probability": 0.0125,
+    "risk_score_pct": 1.25,
+    "decision": "NO_ACTION",
+    "signals_triggered": [],
+    "signal_count": 0,
+    "reasons": [
+      "Multiple moderate risk indicators detected"
+    ],
+    "analyst": "system",
+    "top_features": [
+      {
+        "feature": "foreign_txn",
+        "importance": 0.0926,
+        "value": 0.0
+      },
+      {
+        "feature": "velocity_score",
+        "importance": 0.0777,
+        "value": 0.0
+      },
+      {
+        "feature": "txn_freq",
+        "importance": 0.0641,
+        "value": 0.0
+      },
+      {
+        "feature": "offshore_score",
+        "importance": 0.0397,
+        "value": 0.0
+      },
+      {
+        "feature": "salary_vs_amount",
+        "importance": 0.0386,
+        "value": 0.0
+      },
+      {
+        "feature": "velocity_amount_ratio",
+        "importance": 0.0357,
+        "value": 0.0
+      },
+      {
+        "feature": "crypto_ratio",
+        "importance": 0.03,
+        "value": 0.0
+      },
+      {
+        "feature": "user_avg_amount",
+        "importance": 0.0297,
+        "value": 0.0
+      },
+      {
+        "feature": "occupation_Business",
+        "importance": 0.0238,
+        "value": 0.0
+      },
+      {
+        "feature": "counterparty_Unknown",
+        "importance": 0.0235,
+        "value": 0.0
+      }
+    ],
+    "txn_snapshot": {
+      "amount": 0.0,
+      "velocity_score": 0.0,
+      "txn_freq": 0.0,
+      "behavior_deviation": 0.0,
+      "layering_score": 0.0,
+      "smurfing_score": 0.0,
+      "offshore_score": 0.0
+    }
+  },
+  {
+    "event": "DECISION",
+    "time": "2026-03-28 23:15:18.372891",
+    "customer_id": "KYC1001",
+    "model_version": "v1.0",
+    "fraud_probability": 0.0125,
+    "risk_score_pct": 1.25,
+    "decision": "NO_ACTION",
+    "signals_triggered": [],
+    "signal_count": 0,
+    "reasons": [
+      "Multiple moderate risk indicators detected"
+    ],
+    "analyst": "system",
+    "top_features": [
+      {
+        "feature": "foreign_txn",
+        "importance": 0.0926,
+        "value": 0.0
+      },
+      {
+        "feature": "velocity_score",
+        "importance": 0.0777,
+        "value": 0.0
+      },
+      {
+        "feature": "txn_freq",
+        "importance": 0.0641,
+        "value": 0.0
+      },
+      {
+        "feature": "offshore_score",
+        "importance": 0.0397,
+        "value": 0.0
+      },
+      {
+        "feature": "salary_vs_amount",
+        "importance": 0.0386,
+        "value": 0.0
+      },
+      {
+        "feature": "velocity_amount_ratio",
+        "importance": 0.0357,
+        "value": 0.0
+      },
+      {
+        "feature": "crypto_ratio",
+        "importance": 0.03,
+        "value": 0.0
+      },
+      {
+        "feature": "user_avg_amount",
+        "importance": 0.0297,
+        "value": 0.0
+      },
+      {
+        "feature": "occupation_Business",
+        "importance": 0.0238,
+        "value": 0.0
+      },
+      {
+        "feature": "counterparty_Unknown",
+        "importance": 0.0235,
+        "value": 0.0
+      }
+    ],
+    "txn_snapshot": {
+      "amount": 0.0,
+      "velocity_score": 0.0,
+      "txn_freq": 0.0,
+      "behavior_deviation": 0.0,
+      "layering_score": 0.0,
+      "smurfing_score": 0.0,
+      "offshore_score": 0.0
+    }
+  },
+  {
+    "event": "DECISION",
+    "time": "2026-03-28 23:17:52.643576",
+    "customer_id": "KYC1014",
+    "model_version": "v1.0",
+    "fraud_probability": 0.0125,
+    "risk_score_pct": 1.25,
+    "decision": "NO_ACTION",
+    "signals_triggered": [],
+    "signal_count": 0,
+    "reasons": [
+      "Multiple moderate risk indicators detected"
+    ],
+    "analyst": "system",
+    "top_features": [
+      {
+        "feature": "foreign_txn",
+        "importance": 0.0926,
+        "value": 0.0
+      },
+      {
+        "feature": "velocity_score",
+        "importance": 0.0777,
+        "value": 0.0
+      },
+      {
+        "feature": "txn_freq",
+        "importance": 0.0641,
+        "value": 0.0
+      },
+      {
+        "feature": "offshore_score",
+        "importance": 0.0397,
+        "value": 0.0
+      },
+      {
+        "feature": "salary_vs_amount",
+        "importance": 0.0386,
+        "value": 0.0
+      },
+      {
+        "feature": "velocity_amount_ratio",
+        "importance": 0.0357,
+        "value": 0.0
+      },
+      {
+        "feature": "crypto_ratio",
+        "importance": 0.03,
+        "value": 0.0
+      },
+      {
+        "feature": "user_avg_amount",
+        "importance": 0.0297,
+        "value": 0.0
+      },
+      {
+        "feature": "occupation_Business",
+        "importance": 0.0238,
+        "value": 0.0
+      },
+      {
+        "feature": "counterparty_Unknown",
+        "importance": 0.0235,
+        "value": 0.0
+      }
+    ],
+    "txn_snapshot": {
+      "amount": 0.0,
+      "velocity_score": 0.0,
+      "txn_freq": 0.0,
+      "behavior_deviation": 0.0,
+      "layering_score": 0.0,
+      "smurfing_score": 0.0,
+      "offshore_score": 0.0
+    }
+  },
+  {
+    "event": "DECISION",
+    "time": "2026-03-28 23:22:00.680670",
+    "customer_id": "KYC1011",
+    "model_version": "v1.0",
+    "fraud_probability": 0.0125,
+    "risk_score_pct": 1.25,
+    "decision": "NO_ACTION",
+    "signals_triggered": [],
+    "signal_count": 0,
+    "reasons": [
+      "Multiple moderate risk indicators detected"
+    ],
+    "analyst": "system",
+    "top_features": [
+      {
+        "feature": "foreign_txn",
+        "importance": 0.0926,
+        "value": 0.0
+      },
+      {
+        "feature": "velocity_score",
+        "importance": 0.0777,
+        "value": 0.0
+      },
+      {
+        "feature": "txn_freq",
+        "importance": 0.0641,
+        "value": 0.0
+      },
+      {
+        "feature": "offshore_score",
+        "importance": 0.0397,
+        "value": 0.0
+      },
+      {
+        "feature": "salary_vs_amount",
+        "importance": 0.0386,
+        "value": 0.0
+      },
+      {
+        "feature": "velocity_amount_ratio",
+        "importance": 0.0357,
+        "value": 0.0
+      },
+      {
+        "feature": "crypto_ratio",
+        "importance": 0.03,
+        "value": 0.0
+      },
+      {
+        "feature": "user_avg_amount",
+        "importance": 0.0297,
+        "value": 0.0
+      },
+      {
+        "feature": "occupation_Business",
+        "importance": 0.0238,
+        "value": 0.0
+      },
+      {
+        "feature": "counterparty_Unknown",
+        "importance": 0.0235,
+        "value": 0.0
+      }
+    ],
+    "txn_snapshot": {
+      "amount": 0.0,
+      "velocity_score": 0.0,
+      "txn_freq": 0.0,
+      "behavior_deviation": 0.0,
+      "layering_score": 0.0,
+      "smurfing_score": 0.0,
+      "offshore_score": 0.0
+    }
+  }
+]

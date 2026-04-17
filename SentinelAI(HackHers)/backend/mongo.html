@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AML Report System</title>
+</head>
+<body>
+
+<h2>🚀 SAR Report System</h2>
+
+<button onclick="sendData()">Send Report</button>
+<button onclick="getData()">View Reports</button>
+
+<pre id="output"></pre>
+
+<script>
+const URL = "http://localhost:5000/view-report";
+
+// 👉 POST
+function sendData() {
+    fetch(URL, {
+        method: "POST",
+        headers: {
+            "Content-Type": "application/json"
+        },
+        body: JSON.stringify({
+            customer_id: "C999",
+            amount: 90000,
+            risk: "HIGH"
+        })
+    })
+    .then(res => res.json())
+    .then(data => {
+        document.getElementById("output").innerText = JSON.stringify(data, null, 2);
+    })
+    .catch(err => console.error(err));
+}
+
+// 👉 GET
+function getData() {
+    fetch(URL)
+    .then(res => res.json())
+    .then(data => {
+        document.getElementById("output").innerText = JSON.stringify(data, null, 2);
+    })
+    .catch(err => console.error(err));
+}
+</script>
+
+</body>
+</html>
